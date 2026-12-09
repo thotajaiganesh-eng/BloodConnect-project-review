@@ -121,7 +121,7 @@ http://localhost:5173
 
 BloodConnect is deployed using Netlify.
 
-Live URL: https://bloodconnect.netlify.app
+Live URL: https://blooodconnect.netlify.app
 
 ## 🎯 Project Objectives
 
