@@ -4,7 +4,7 @@
 
 BloodConnect is a web-based blood donation and blood availability management platform that connects blood donors, patients, and hospitals in one place. It helps people register as blood donors, request blood when needed, check blood availability, and discover nearby blood donation camps.
 
-🌐 **Live Website:** https://bloodconnect.netlify.app
+🌐 **Live Website:** https://blooodconnect.netlify.app
 
 ---
 
